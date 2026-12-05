@@ -1,0 +1,27 @@
+/* Design tokens. The mono theme (theme-mono.css) overrides these. */
+:root {
+  --c-primary: #1f4fae;
+  --c-navy: #14357f;
+  --c-navy-deep: #16306f;
+  --c-ink: #1b2a4e;
+  --c-text: #2d3a55;
+  --c-yellow: #fdc83a;
+  --c-yellow-ink: #3a2a00;
+  --c-cream: #fff4d9;
+  --c-sky: #e8f0fe;
+  --c-sky-line: #cfdcf5;
+  --c-card: #ffffff;
+  --c-page: #ffffff;
+  --c-on-dark: #ffffff;
+  --c-green: #b9d96a;
+  --c-nav-active: #0a58b8;
+  --c-join: #ffd24a;
+
+  --font-body: 'Nunito', system-ui, sans-serif;
+  --font-display: 'Kalam', 'Nunito', cursive;
+
+  --radius-pill: 999px;
+  --radius-card: 22px;
+  --shadow-card: 0 6px 22px rgba(30, 60, 130, 0.1);
+  --page-max: 1100px;
+}
